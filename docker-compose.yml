@@ -1,0 +1,8 @@
+services:
+  mongodb:
+    image: mongo:7
+    container_name: certification-mongodb
+    ports: ["27017:27017"]
+    volumes: ["certification_mongo_data:/data/db"]
+volumes:
+  certification_mongo_data:
